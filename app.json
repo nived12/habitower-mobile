@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "habitower-mobile",
+    "slug": "habitower-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.habitower.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.habitower.mobile"
+    },
+    "scheme": "habitower",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
